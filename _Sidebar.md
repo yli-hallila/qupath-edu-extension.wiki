@@ -3,7 +3,7 @@ I. **QuPath Edu**
  * _System requirments_
  * _Supported image formats_
 
-II. **Getting started [Users]**
+II. **Getting started [Everyone]**
 
 III. **[Getting started [Teachers]](https://github.com/yli-hallila/qupath-edu-extension/wiki/Getting-Started-%5BTeachers%5D)**
  * [Workspaces](https://github.com/yli-hallila/qupath-edu-extension/wiki/Workspaces)
