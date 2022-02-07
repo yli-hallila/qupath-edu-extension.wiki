@@ -9,9 +9,7 @@
  * [Workspaces](https://github.com/yli-hallila/qupath-edu-extension/wiki/Workspaces)
  * [Subjects](https://github.com/yli-hallila/qupath-edu-extension/wiki/Subjects)
  * [Projects](https://github.com/yli-hallila/qupath-edu-extension/wiki/Projects)
-
 ---
-
  * _Users_
  * [Slides](https://github.com/yli-hallila/qupath-edu-extension/wiki/Slides)
  * _Backups_
