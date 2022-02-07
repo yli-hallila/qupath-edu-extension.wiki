@@ -1,6 +1,6 @@
 I. **QuPath Edu**
  * [What is QuPath Edu?](https://github.com/yli-hallila/qupath-edu-extension/wiki)
- * _System requirments_
+ * _System requirements_
  * _Supported image formats_
 
 II. **Getting started [Everyone]**
