@@ -5,7 +5,7 @@ I. **QuPath Edu**
 
 II. **Getting started [Users]**
 
-III. **[Getting started [Teachers]](https://github.com/yli-hallila/qupath-edu-extension/wiki/Getting)**
+III. **[Getting started [Teachers]](https://github.com/yli-hallila/qupath-edu-extension/wiki/Getting-Started-%5BTeachers%5D)**
  * [Workspaces](https://github.com/yli-hallila/qupath-edu-extension/wiki/Workspaces)
  * [Subjects](https://github.com/yli-hallila/qupath-edu-extension/wiki/Subjects)
  * [Projects](https://github.com/yli-hallila/qupath-edu-extension/wiki/Projects)
